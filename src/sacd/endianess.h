@@ -54,7 +54,7 @@
 #include <sys/param.h>
 #endif
 
-#if defined(__linux__) || defined(__GLIBC__)
+#if defined(__linux__) || defined(__GLIBC__) || defined(__EMSCRIPTEN__)
 #include <byteswap.h>
 #define SWAP16(x) x = bswap_16(x)
 #define SWAP32(x) x = bswap_32(x)
