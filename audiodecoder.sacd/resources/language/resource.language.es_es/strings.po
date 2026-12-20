@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-01-18 17:41+0000\n"
+"PO-Revision-Date: 2026-12-20 10:36+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-audio-decodersencoders/audiodecoder-sacd/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Super Audio CD ISO image"
@@ -23,7 +23,7 @@ msgstr "Imagen ISO Super Audio CD"
 
 msgctxt "Addon Description"
 msgid "This addon allows Kodi to read content from a Super Audio CD ISO image.[CR][CR]Super Audio CD (SACD) is a read-only optical disc format for audio storage, introduced in 1999, developed jointly by Sony and Philips Electronics to be the successor to the Compact Disc.[CR][CR]The SACD format offers more audio channels (e.g. surround sound), a higher bit rate, and longer playing time than a conventional CD."
-msgstr "Este addon permite a Kodi leer contenido de una imagen ISO de Super Audio CD.[CR][CR]Super Audio CD (SCAD) es un formato de disco óptico de solo lectura para almacenamiento de audio, introducido en 1999 y desarrollado conjuntamente por Sony y Philips Electronics para ser el sucesor del Compact Disc.[CR][CR]El formato SACD ofrece mas canales de audio (p.ej. sonido Surround), una tasa de bits más alta, y más tiempo de reproducción que un CD convencional."
+msgstr "Este Addon permite a Kodi leer contenido de una imagen ISO de Super Audio CD.[CR][CR]Super Audio CD (SACD) es un formato de disco óptico de solo lectura para almacenamiento de audio, presentado en 1999 y desarrollado conjuntamente por Sony y Philips Electronics como sucesor del Compact Disc.[CR][CR]El formato SACD ofrece más canales de audio (p. ej. sonido envolvente), una tasa de bits más alta y más tiempo de reproducción que un CD convencional."
 
 # [Consistency] Make terms, settings names, brands and other minutiae, consistent throughout file.
 # [Capitalization] Avoid capitalizing every second word. See http://grammarist.com/capitalization/
@@ -55,12 +55,12 @@ msgstr "Cambiar el volumen LFE con el ajuste definido durante la reproducción."
 #. Settings list selection about used samplerate where given to Kodi
 msgctxt "#30024"
 msgid "PCM Samplerate"
-msgstr "Tasa de bits PCM"
+msgstr "Frecuencia de Muestreo PCM"
 
 #. Help text to list selection setting on id 30024.
 msgctxt "#30025"
 msgid "Sample rate to which the stream is reduced."
-msgstr "Tasa de bits a la que se reduce el flujo."
+msgstr "Frecuencia de muestreo a la que se reduce el flujo."
 
 #. Settings list selection about DSD2PCM mode, where does the SACD data conversion and downsampling to format used for playback in Kodi
 msgctxt "#30026"
@@ -85,27 +85,27 @@ msgstr "Multietapa (64fp)"
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30030"
 msgid "Direct (32fp, 30kHz lowpass)"
-msgstr "Directo (32fp, 30kHz paso-bajo)"
+msgstr "Directo (32fp, paso bajo de 30kHz)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30031"
 msgid "Direct (64fp, 30kHz lowpass)"
-msgstr "Directo (64fp, 30kHz pasobajo)"
+msgstr "Directo (64fp, paso bajo de 30kHz)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30032"
 msgid "Installable FIR (32fp)"
-msgstr "FIR instalable (32fp)"
+msgstr "FIR Instalable (32fp)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30033"
 msgid "Installable FIR (64fp)"
-msgstr "FIR instalable (64fp)"
+msgstr "FIR Instalable (64fp)"
 
 #. Settings button to open file selection dialog about a usable FIR filter
 msgctxt "#30034"
 msgid "Select file with usable FIR filter"
-msgstr "Escoja el archivo del filtro FIR usable"
+msgstr "Seleccionar archivo con un filtro FIR utilizable"
 
 #. Help text to list selection setting on id 30034.
 msgctxt "#30035"
@@ -181,7 +181,7 @@ msgstr "Regresar cuando el área de pista preferida esté vacía"
 #. Help text to boolean setting on id 30052.
 msgctxt "#30053"
 msgid "If preferred tracks (stereo or multichannel) are not available, a different method is used to fall back."
-msgstr "Si las pistas preferidas (estéreo o multicanal) no están disponibles, hay opciones diferentes para regresar."
+msgstr "Si las pistas preferidas (estéreo o multicanal) no están disponibles, se usa otro método alternativo."
 
 #. Format label about selectable volume in dB, for settings defined with label id 30020 and 30022
 msgctxt "#30070"
