@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-04-07 16:57+0000\n"
+"PO-Revision-Date: 2026-12-29 07:58+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-audio-decodersencoders/audiodecoder-sacd/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Super Audio CD ISO image"
@@ -35,12 +35,12 @@ msgstr "Detta tillägg gör att Kodi kan läsa innehåll från en Super Audio CD
 #. Settings slider to change/adjust main volume about played songs, before given to Kodi.
 msgctxt "#30020"
 msgid "Volume adjust"
-msgstr "Justera volym"
+msgstr "Volymjustering"
 
 #. Help text to slider setting on id 30020.
 msgctxt "#30021"
 msgid "To change speaker volume with setting value during playback."
-msgstr "Ändra högtalarvolymen med inställningsvärdet under uppspelning."
+msgstr "Justerar högtalarvolymen enligt inställningsvärdet under uppspelning."
 
 #. Settings slider to change/adjust LFE volume about played songs, before given to Kodi.
 msgctxt "#30022"
@@ -50,7 +50,7 @@ msgstr "LFE-justering"
 #. Help text to slider setting on id 30022.
 msgctxt "#30023"
 msgid "To change LFE volume with setting value during playback."
-msgstr "För att ändra LFE-volymen med inställningsvärdet under uppspelning."
+msgstr "Justerar LFE-volymen enligt inställningsvärdet under uppspelning."
 
 #. Settings list selection about used samplerate where given to Kodi
 msgctxt "#30024"
@@ -60,7 +60,7 @@ msgstr "PCM-samplingsfrekvens"
 #. Help text to list selection setting on id 30024.
 msgctxt "#30025"
 msgid "Sample rate to which the stream is reduced."
-msgstr "Samplingsfrekvens som strömmen reduceras till."
+msgstr "Samplingsfrekvens som strömmen nedsamplas till."
 
 #. Settings list selection about DSD2PCM mode, where does the SACD data conversion and downsampling to format used for playback in Kodi
 msgctxt "#30026"
@@ -75,22 +75,22 @@ msgstr "Bearbetningsläge för strömmen för att utföra bästa möjliga omsamp
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30028"
 msgid "Multistage (32fp)"
-msgstr "Multistage (32fp)"
+msgstr "Flerstegs (32fp)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30029"
 msgid "Multistage (64fp)"
-msgstr "Multistage (64fp)"
+msgstr "Flerstegs (64fp)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30030"
 msgid "Direct (32fp, 30kHz lowpass)"
-msgstr "Direkt (32fp, 30kHz lowpass)"
+msgstr "Direkt (32fp, 30 kHz lågpass)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30031"
 msgid "Direct (64fp, 30kHz lowpass)"
-msgstr "Direkt (64fp, 30kHz lowpass)"
+msgstr "Direkt (64fp, 30 kHz lågpass)"
 
 #. List selection value about DSD2PCM mode, by setting defined with id 30026
 msgctxt "#30032"
@@ -121,12 +121,12 @@ msgstr "FIR-filterfil"
 #. or to select multichannel (and as fallback stereo, if multichannel not available) or allow both (All) where default.
 msgctxt "#30037"
 msgid "Preferable area"
-msgstr "Föredraget område"
+msgstr "Föredragen ljudzon"
 
 #. Help text to list selection setting on id 30037.
 msgctxt "#30038"
 msgid "To select the songs for the respective number of speakers."
-msgstr "För att välja låtar för respektive antal högtalare."
+msgstr "Väljer spår för respektive antal högtalare."
 
 #. List selection value about preferable area, by setting defined with id 30037
 msgctxt "#30039"
@@ -146,27 +146,27 @@ msgstr "Flerkanalig"
 #. List selection value about samplerate, by setting defined with id 30024
 msgctxt "#30042"
 msgid "44.1 kHz"
-msgstr "44.1 kHz"
+msgstr "44,1 kHz"
 
 #. List selection value about samplerate, by setting defined with id 30024
 msgctxt "#30043"
 msgid "88.2 kHz"
-msgstr "88.2 kHz"
+msgstr "88,2 kHz"
 
 #. List selection value about samplerate, by setting defined with id 30024
 msgctxt "#30044"
 msgid "176.4 kHz"
-msgstr "176.4 kHz"
+msgstr "176,4 kHz"
 
 #. List selection value about samplerate, by setting defined with id 30024
 msgctxt "#30045"
 msgid "352.8 kHz"
-msgstr "352.8 kHz"
+msgstr "352,8 kHz"
 
 #. Boolean setting to enable sort all stereo tracks first, then all multichannel tracks.
 msgctxt "#30050"
 msgid "Separate stereo and multichannel tracks"
-msgstr "Separata stereo- och flerkanaliga spår"
+msgstr "Separera stereo- och flerkanalsspår"
 
 #. Help text to boolean setting on id 30050.
 msgctxt "#30051"
@@ -176,12 +176,12 @@ msgstr "Sortera först stereospår och sedan alla flerkanaliga spår."
 #. Boolean setting to allow play fallback if Multichannel selected and only Stereo available, or the other direction
 msgctxt "#30052"
 msgid "Fall back when preferred track area is empty"
-msgstr "Fall tillbaka när det föredragna spårområdet är tomt"
+msgstr "Använd alternativ när föredragen ljudzon saknas"
 
 #. Help text to boolean setting on id 30052.
 msgctxt "#30053"
 msgid "If preferred tracks (stereo or multichannel) are not available, a different method is used to fall back."
-msgstr "Om föredragna spår (stereo eller flerkanaliga) inte är tillgängliga används en annan metod för att falla tillbaka."
+msgstr "Om föredragna spår (stereo eller flerkanaliga) inte är tillgängliga används ett alternativ."
 
 #. Format label about selectable volume in dB, for settings defined with label id 30020 and 30022
 msgctxt "#30070"
